@@ -7,6 +7,7 @@ W PowerShellu ustaw `DATABASE_URL` na adres wybranej bazy i uruchom polecenie z 
 ```powershell
 psql $env:DATABASE_URL -v ON_ERROR_STOP=1 --single-transaction `
   --file=migrations/001_create_games.sql `
+  --file=migrations/002_create_orders.sql `
   --file=seeds/001_demo_games.sql
 ```
 
